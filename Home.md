@@ -30,4 +30,4 @@ The thermostat is in principle a relatively simple function. You set your desire
 - Ready for scheduling in future updates.
 
 
-<img width="524" height="366" alt="controller" src="https://github.com/user-attachments/assets/72ddea74-5e72-4b5d-9afb-d4c3b0a7c42c" />
+<img width="2000" height="1268" alt="controller" src="https://github.com/user-attachments/assets/6b1d9f1b-d59e-44ab-882f-c8a6a8a5c32e" />
