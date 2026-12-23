@@ -76,15 +76,12 @@ The webpages are set up as poly-lingual. It will automatically detect the langua
 Languages are loaded as JSON-files and all texts on the pages are swapped on the fly. Currently there are English, French, German, Norwegian and Swedish language files. If your language isn’t found it will default to English. 
 The default language file (language-xx-XX.json) can be copied and translated to a new language. Any language should be automatically recognized based on browser language if they are named correctly. 
 If you don’t know the language code for your browser, load a HTML document with this line in your browser, and check the console:
-`<script>`
-`let lang=navigator.language; console.log(lang);`
-`</script>`
+
+`<script>let lang=navigator.language; console.log(lang);</script>`
 
 If you want to add your language file to the selector on the settings page, just add an option in the selector using the pattern:
 
-`<option value="el-GR">`
-  `Greek (Greece)`
-`</option>`
+`<option value="el-GR">Greek (Greece)</option>`
 
 ## Emergency stop 
 will stop the heater and deactivate the thermostat immediately (well, after you confirm the choice.) This should only be used in an emergency. Stopping the heater while in startup sequence may cause build up of soot in the burner.
