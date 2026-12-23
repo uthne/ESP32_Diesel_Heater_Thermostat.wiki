@@ -28,3 +28,6 @@ The thermostat is in principle a relatively simple function. You set your desire
 - Internal Real Time Clock with backup battery
 - Internal clock can be synchronized with NTP clock over internet.
 - Ready for scheduling in future updates.
+
+
+<img width="524" height="366" alt="controller" src="https://github.com/user-attachments/assets/72ddea74-5e72-4b5d-9afb-d4c3b0a7c42c" />
