@@ -78,7 +78,7 @@ Next it will show a symbol of a snowflake indicating it is not heating. On the r
 At the bottom left 8 rectangles shows the steps of the heater and by default it is set to level 5. Number of steps must be set correctly for your heater in the web interface for it to work correctly. On the right there are some tiny icons indicating settings. A tiny arrow going in a 3/4 circle indicates automatic step-control, and a small clock will indicate it is synced with NTP.
 A tiny padlock indicates buttons are locked, and you’ll not be able to adjust temperature or activate the thermostat.
 
-Note: You can override the locked keys by pushing the middle button twice, to show the info screen (a drawing of the buttons and an arrow with “3 sec.” on it), and push the DOWN button.
+_Note: You can override the locked keys by pushing the middle button twice, to show the info screen (a drawing of the buttons and an arrow with “3 sec.” on it), and push the DOWN button._
 
 You set the temperature with the up and down arrows, and the swing with left and right. 
 
