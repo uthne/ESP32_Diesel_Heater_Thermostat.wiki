@@ -1,5 +1,3 @@
-## GETTING STARTED
-
 Upon first start the thermostat controller will set up a WiFi access point. You have to log on to the network it sets up with your phone or computer. The network name and IP address for the setup page are displayed on the OLED screen at startup. You can access this information again by clicking the middle button (No 5).
 
 If you have entered the credentials for your local WiFi, the thermostat will try to connect to your network. Information about the network and IP address are displayed at startup, and are accessible by clicking the middle button.
